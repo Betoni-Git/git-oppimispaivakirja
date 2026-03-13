@@ -8,5 +8,5 @@ Mergen kanssa oli muutamia haasteita, kun en ollut aivan kartalla aluksi eri toi
 
 | Komento | Kuvaus |
 | --------| ------ |
-| git status | näyttää esimerkiksi tiedostojen tilanteen (muokattuna, valmiina tallennettavaksi, tallennettu) |
-| start ... | suorittaa (ainakin) html-koodin selaimessa |
+| git status | näyttää esimerkiksi tiedostojen tilanteen (muokattuna/modified, valmiina tallennettavaksi/staged, tallennettu) |
+| start ... | ei ilmeisesti git-komento, mutta suorittaa (ainakin) html-koodin selaimessa |
