@@ -2,11 +2,11 @@
 
 __Mikä osion tehtävissä oli vaikeaa ja mikä helppoa? Mikä auttoi minua oppimaan? Miten selvitin esteet, jotka vaikuttivat tehtävän suorittamiseen?__
 
-Kirjoita tähän vastauksesi
+Nooh enpä tiedä oliko mikään erityisen haastavaa tahi erityisen helppoa. Samankaltaista "uuden ja jännittävän" opettelua kaikkinensa. Ohjeita oli luettava tarkasti, jotta varmasti ymmärsi mikä kohta liittyy mihinkin. Soitin kerran ystävälleni, jotta ymmärsin kunnolla tuon fork-idean.
 
 ## Osiossa käyttämäni Git-komennot
 
 | Komento | Kuvaus |
 | --------| ------ |
-| kirjoita tähän komento | tähän lyhyt kuvaus, mitä komento tekee |
-| kirjoita tähän komento | tähän lyhyt kuvaus, mitä komento tekee |
+| git remote add origin (osoite) | Yhdistää paikallisen repon GitHubiin |
+| git pull | Hakee GitHubin muutokset ja yhdistää ne paikalliseen koodiin |
